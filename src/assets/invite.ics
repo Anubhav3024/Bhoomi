@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Africa/Johannesburg
+X-LIC-LOCATION:Africa/Johannesburg
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0200
+TZNAME:GMT+2
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Africa/Johannesburg:20260116T170000
+DTEND;TZID=Africa/Johannesburg:20260116T180000
+DTSTAMP:20260115T174726Z
+ORGANIZER;CN=Buks Ngcolomba:mailto:buks.ngcolomba@gmail.com
+UID:1ggqo5b5i54234rvhohekeribg@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=anubhavsiingh3024@gmail.com;X-NUM-GUESTS=0:mailto:anubhavsiingh3024
+ @gmail.com
+X-GOOGLE-CONFERENCE:https://meet.google.com/jna-oznj-djm
+X-MICROSOFT-CDO-OWNERAPPTID:-458141313
+CREATED:20260115T174713Z
+DESCRIPTION:-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~
+ :~:~:~:~:~:~:~:~::~:~::-\nJoin with Google Meet: https://meet.google.com/jn
+ a-oznj-djm\n\nLearn more about Meet at: https://support.google.com/a/users/
+ answer/9282720\n\nPlease do not edit this section.\n-::~:~::~:~:~:~:~:~:~:~
+ :~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~::~:~::-
+LAST-MODIFIED:20260115T174717Z
+LOCATION:https://meet.google.com/jna-oznj-djm
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Anubhav<>Buks - Frontend Engineering
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

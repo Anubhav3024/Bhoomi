@@ -1,0 +1,189 @@
+.about-us-container {
+  min-height: 100vh;
+  /* Green background with 40% opacity */
+  background-color: rgba(46, 125, 50, 0.4);
+  font-family: Arial, sans-serif;
+  color: #2e7d32; /* Primary green */
+  padding: 0;
+}
+
+/* ========== About Us Content ========== */
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-top: 40px;
+}
+
+.main-heading {
+  font-size: 3rem;
+  color: var(--green-dark, #1b5e20); /* Darker green for clearer reading */
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.hero-quote {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1b5e20; /* Darker green for contrast against bg */
+  margin: 0;
+  font-style: italic;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Refactored Card Styles */
+.info-card {
+  background-color: white;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Stronger shadow for "outcoming" effect */
+  display: flex;
+  flex-direction: column; /* Stack header and body vertically */
+  overflow: hidden; /* To verify header border radius works matches card */
+  transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.info-card-header {
+  background-color: var(--green-primary, #2e7d32);
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  /* Icon inside header is fine as is, usually white or accent works */
+}
+
+.info-card-header h3 {
+  margin: 0;
+  color: white;
+  font-size: 1.4rem;
+}
+
+.info-card-content {
+  padding: 20px;
+  color: #5d4037; /* Soil top color */
+}
+
+.info-card-content p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.info-card-content p:last-child {
+  margin-bottom: 0;
+}
+
+.info-card-content ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.info-card-content li {
+  margin-bottom: 6px;
+}
+
+/* Technology strip and vision section - updating shadows for consistency */
+.technology-strip {
+  background-color: var(--green-primary, #2e7d32);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.technology-strip h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.tech-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.tech-icon {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.vision-section {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vision-section h3 {
+  color: var(--green-primary, #2e7d32);
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.vision-section p {
+  color: #5d4037;
+  line-height: 1.6;
+  margin: 0 0 10px 0;
+}
+
+@media (max-width: 768px) {
+  .hero-quote {
+    font-size: 1.5rem;
+  }
+
+  .main-heading {
+    font-size: 2.5rem;
+  }
+
+  /* Adjust tech icons layout if needed */
+  .tech-icons {
+    flex-direction: column;
+  }
+}
+
+/* Mobile adjustments for header */
+@media (max-width: 480px) {
+  .header-actions {
+    gap: 8px;
+  }
+
+  .btn-home {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .btn-theme-toggle {
+    padding: 8px 12px;
+    font-size: 16px;
+    min-width: 40px;
+  }
+}

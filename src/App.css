@@ -1,0 +1,383 @@
+/* 🌱 Bhoomi Professional Color System - Light & Dark Themes */
+
+:root {
+  /* 🎨 PRIMARY GREEN PALETTE */
+  --green-primary: #4caf50;
+  --green-dark: #2e7d32;
+  --green-deep: #1b5e20;
+  --green-light: #66bb6a;
+  --green-lighter: #81c784;
+  --green-highlight: #a5d6a7;
+  --green-action: #388e3c;
+  --green-hover: #43a047;
+
+  /* 🌞 LIGHT MODE - Refined Bhoomi Green Theme */
+
+  /* Base & Layout */
+  --bg-primary: #f5f9f6; /* Soft Farm White */
+  --bg-secondary: #ffffff; /* Pure White */
+  --bg-tertiary: #eaf4ec; /* Light Mint */
+  --bg-card: #ffffff; /* Pure White */
+  --bg-hover: #f0f4f8; /* Soft Hover */
+
+  /* Text Colors */
+  --text-primary: #1b3a2f; /* Forest Green */
+  --text-secondary: #344e41; /* Dark Olive */
+  --text-muted: #6b8f7a; /* Grey Green */
+  --text-light: #8fae9a; /* Light Grey Green */
+
+  /* Borders & Dividers */
+  --border-color: #d6e5da; /* Soft Green Grey */
+  --border-light: #e8f0eb; /* Very Light Border */
+
+  /* Header & Sidebar */
+  --header-bg: linear-gradient(90deg, #2e7d32, #388e3c);
+  --sidebar-bg: #2f6f3a; /* Deep Leaf Green */
+  --sidebar-active: #66bb6a; /* Highlight Green */
+  --sidebar-hover: #4caf50; /* Soft Glow Green */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(46, 125, 50, 0.08);
+  --shadow-md: 0 4px 6px rgba(46, 125, 50, 0.1);
+  --shadow-lg: 0 10px 15px rgba(46, 125, 50, 0.12);
+
+  /* Status Colors */
+  --success: #2e7d32;
+  --info: #0288d1;
+  --warning: #f9a825;
+  --error: #d32f2f;
+
+  /* Interactive States */
+  --focus-ring: #a5d6a7;
+  --active-state: #2e7d32;
+
+  /* Secondary Actions (Soil Tones) */
+  --secondary-btn: #8d6e63;
+  --secondary-hover: #795548;
+}
+
+/* 🌙 DARK MODE - Professional Agriculture Dark Green */
+[data-theme="dark"] {
+  /* Base & Layout */
+  --bg-primary: #0e1b14; /* Jungle Black Green */
+  --bg-secondary: #16281e; /* Dark Moss */
+  --bg-tertiary: #1f3a2e; /* Elevated Green */
+  --bg-card: #1f3a2e; /* Elevated Green */
+  --bg-hover: #2e4f3e; /* Hover State */
+
+  /* Text Colors - High Contrast */
+  --text-primary: #e8f5e9; /* Soft White */
+  --text-secondary: #b7d8c1; /* Mint Grey */
+  --text-muted: #8fae9a; /* Low Contrast Green */
+  --text-light: #6b8f7a; /* Darker Muted */
+
+  /* Borders & Dividers */
+  --border-color: #2e4f3e; /* Muted Green */
+  --border-light: #3a5f4e; /* Slightly Lighter */
+
+  /* Header & Sidebar */
+  --header-bg: linear-gradient(90deg, #1b5e20, #2e7d32);
+  --sidebar-bg: #163823; /* Deep Forest */
+  --sidebar-active: #4caf50; /* Glow Green */
+  --sidebar-hover: #66bb6a; /* Soft Neon */
+
+  /* Shadows - Adapted for Dark */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+
+  /* Enhanced Greens for Dark Mode */
+  --green-primary: #4caf50;
+  --green-dark: #66bb6a;
+  --green-light: #81c784;
+  --green-action: #00e676;
+
+  /* Status Colors - Brighter */
+  --success: #00c853;
+  --info: #26c6da;
+  --warning: #ffb300;
+  --error: #ff5252;
+
+  /* Interactive States */
+  --focus-ring: #1de9b6;
+  --active-state: #00e676;
+
+  /* Secondary Actions */
+  --secondary-btn: #81c784;
+  --secondary-hover: #a5d6a7;
+}
+
+/* 🌐 GLOBAL STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+}
+
+/* 🔄 LOADER */
+.loader-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  gap: 30px;
+}
+
+.loading-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--green-primary);
+  margin: 0;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* 📦 ENHANCED CARD STYLES */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--green-primary);
+}
+
+/* 🔘 BUTTON STYLES */
+.btn-primary {
+  background: var(--green-primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover {
+  background: var(--green-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:active {
+  background: var(--active-state);
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: var(--secondary-btn);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--secondary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--green-dark);
+  border: 2px solid var(--green-primary);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: var(--green-primary);
+  color: white;
+}
+
+/* 📝 INPUT STYLES */
+input,
+textarea,
+select {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--green-primary);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* 📜 SCROLLBAR STYLING */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green-primary);
+}
+
+/* 🌙 Dark Mode Scrollbar */
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--green-primary);
+}
+
+/* 🔔 NOTIFICATION STYLES */
+.notification {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.notification.success {
+  background: var(--success);
+  color: white;
+}
+
+.notification.info {
+  background: var(--info);
+  color: white;
+}
+
+.notification.warning {
+  background: var(--warning);
+  color: var(--text-primary);
+}
+
+.notification.error {
+  background: var(--error);
+  color: white;
+}
+
+/* 🎯 LINK STYLES */
+a {
+  color: var(--green-action);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--green-primary);
+  text-decoration: underline;
+}
+
+[data-theme="dark"] a {
+  color: #69f0ae;
+}
+
+[data-theme="dark"] a:hover {
+  color: var(--green-light);
+}
+
+/* 🎨 UTILITY CLASSES */
+.text-primary {
+  color: var(--text-primary);
+}
+.text-secondary {
+  color: var(--text-secondary);
+}
+.text-muted {
+  color: var(--text-muted);
+}
+.text-success {
+  color: var(--success);
+}
+.text-error {
+  color: var(--error);
+}
+.text-warning {
+  color: var(--warning);
+}
+
+.bg-primary {
+  background: var(--bg-primary);
+}
+.bg-secondary {
+  background: var(--bg-secondary);
+}
+.bg-card {
+  background: var(--bg-card);
+}
+
+.border-primary {
+  border-color: var(--border-color);
+}
+.border-green {
+  border-color: var(--green-primary);
+}
